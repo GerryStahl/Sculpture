@@ -2,6 +2,8 @@
 
 This project converts physical sculptures, such as my wood carvings and ceramic sculptures, into digital wireframes that can be animated and rendered as MP4 videos.
 
+Animating sculpture: An AI-agent-assisted process to generate wireframes of Gerry Stahl’s sculptures and to produce videos of the models with different skins and various movements. Includes an end-to-end Python pipeline for reconstructing 3-D wireframe models of sculptures from videos of the sculptures rotating. It then selects skins for each model, including the original skin (e.g., wood), metal, glass, primary colors, etc. It defines movements of multiple models across the screen, including scaling, lighting and separate movements of individual parts of each model. It then creates a brief video of the models moving – typically about 2 minutes long.  
+
 The initial product is a set of videos that are displayed on my website at: https://gerrystahl.net/sculpture/animation . They feature 5 carvings from Chatham swamp maple wood in my "emergents" series. 
 -  video 1: The 5 carvings rotate slowly as they glide back and forth across the screen.
 -  video 2: The 5 carvings are transformed with metallic skins and they glide in more complex paths.
